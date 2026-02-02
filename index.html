@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="he">
+<head>
+<meta charset="UTF-8">
+<title>שאלה קטנה לנועם ❤️</title>
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #ffb6c1, #ffe4e1);
+        font-family: Arial, sans-serif;
+        direction: rtl;
+    }
+
+    .box {
+        background: white;
+        padding: 40px 50px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    h1 {
+        margin-bottom: 30px;
+        font-size: 24px;
+    }
+
+    button {
+        font-size: 18px;
+        padding: 12px 24px;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        margin: 10px;
+    }
+
+    #yesBtn {
+        background: #ff4d6d;
+        color: white;
+    }
+
+    #noBtn {
+        background: #ccc;
+        position: absolute;
+    }
+
+    .hearts {
+        font-size: 26px;
+        margin-top: 15px;
+    }
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h1>נועם ❤️<br>
+    האם ב־14.2 את תבואי איתי לדייט משוגע?</h1>
+
+    <button id="yesBtn" onclick="yes()">כן!!! 😍</button>
+    <button id="noBtn">לא</button>
+
+    <div class="hearts">💖💘💝</div>
+</div>
+
+<script>
+const noBtn = document.getElementById("noBtn");
+
+noBtn.addEventListener("mouseover", moveButton);
+noBtn.addEventListener("click", moveButton);
+
+function moveButton() {
+    const x = Math.random() * (window.innerWidth - 100);
+    const y = Math.random() * (window.innerHeight - 50);
+
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+}
+
+function yes() {
+    document.body.innerHTML = `
+        <div style="
+            height:100vh;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            background:linear-gradient(135deg,#ffb6c1,#ffe4e1);
+            font-family:Arial;
+            text-align:center;
+            direction:rtl;">
+            <h1>ישששש 🥹💖</h1>
+            <h2>נועם, מחכה לדייט ב־14.2 😏✨</h2>
+            <div style="font-size:40px">💘💘💘</div>
+        </div>
+    `;
+}
+</script>
+
+</body>
+</html>
